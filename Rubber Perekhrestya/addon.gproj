@@ -1,0 +1,22 @@
+GameProject {
+ ID "RubberPerekhrestya"
+ GUID "686687001E54CCE8"
+ TITLE "Rubber Perekhrestya"
+ Dependencies {
+  "6585192C1F76F233" "58D0FB3206B6F859" "6109572980E4E3F7"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

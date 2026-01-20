@@ -1,0 +1,66 @@
+$grp GenericEntity : "{B9D6224981D12A17}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_FIA_05.et" {
+ {
+  coords 914.983 1.253 3529.802
+  angles 0 89.379 0
+ }
+ {
+  coords 921.225 1.246 3530.029
+  angles 0 89.379 0
+ }
+ {
+  coords 927.458 1.265 3530.225
+  angles 0 89.379 0
+ }
+ {
+  coords 1809.775 14.507 2996.31
+  angles 0 179.637 0
+ }
+ {
+  coords 2612.23 14.033 2613.048
+  angles 0 -89.253 0
+ }
+ {
+  coords 2440.601 8.228 1959.961
+  angles 0 -71.515 0
+ }
+ {
+  coords 2083.25 2.337 1578.466
+  angles 0 0.955 0
+ }
+ {
+  coords 1414.312 6.333 1583.605
+  angles 0 95.142 0
+ }
+ {
+  coords 904.27 1.901 781.709
+  angles 0 -89.253 0
+ }
+ {
+  coords 1774.406 11.606 611.743
+  angles 0 -0.292 0
+ }
+ {
+  coords 2750.549 2.057 80.758
+  angles 0 -90.681 0
+ }
+ {
+  coords 2744.207 2.062 80.711
+  angles 0 -90.681 0
+ }
+ {
+  coords 2737.989 2.063 80.636
+  angles 0 -90.681 0
+ }
+ {
+  coords 3087.325 2.196 889.27
+  angles 0 -90.681 0
+ }
+ {
+  coords 1263.185 2.923 2018.535
+  angles 0 -4.49 0
+ }
+ {
+  coords 482.268 1.298 2480.216
+  angles 0 178.306 0
+ }
+}

@@ -1,0 +1,41 @@
+GenericEntity {
+ ID "5AFC9B0D8792F4E2"
+ {
+  GenericEntity {
+   ID "5CCED514A5908822"
+   components {
+    Persistence "{65EE81B2F85C473C}" {
+     Enabled 0
+    }
+    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+     Enabled 0
+    }
+    SCR_FactionAffiliationComponent "{5CCEC6039525B984}" {
+     Enabled 0
+    }
+    Hierarchy "{5CCED51553F518B4}" {
+     Enabled 0
+    }
+   }
+   Flags 0 0x1
+  }
+  GenericEntity {
+   ID "606078EE23DE48AC"
+   components {
+    Persistence "{65EE81B2F85C473C}" {
+     Enabled 0
+    }
+    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+     Enabled 0
+    }
+    SCR_FactionAffiliationComponent "{5CCEC6039525B984}" {
+     Enabled 0
+    }
+    Hierarchy "{5CCED51553F518B4}" {
+     Enabled 0
+    }
+   }
+   Flags 0 0x1
+  }
+ }
+}

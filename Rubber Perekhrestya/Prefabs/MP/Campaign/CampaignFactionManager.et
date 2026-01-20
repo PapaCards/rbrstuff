@@ -1,0 +1,54 @@
+SCR_CampaignFactionManager : "{F1AC26310BAE3788}Prefabs/MP/Campaign/CampaignFactionManager.et" {
+ ID "50A6CDA4F7C1474A"
+ m_aRanks {
+  SCR_RankID "{5CB0777E83631136}" {
+   m_iRank RENEGADE
+   m_bIsRenegade 1
+   m_iRequiredXP -51
+  }
+  SCR_RankID "{5CB0777E828E61F3}" {
+   m_iRank PRIVATE
+   m_iRequiredXP -50
+  }
+  SCR_RankIDCampaign "{5CB0777E803B7EA2}" {
+   m_iRank CORPORAL
+   m_iRequiredXP 400
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{5CB0777E8F0E82AF}" {
+   m_iRank SERGEANT
+   m_iRequiredXP 850
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{5CB0777E8BE66EC2}" {
+   m_iRank LIEUTENANT
+   m_iRequiredXP 1500
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{5CB0777E8AD658D6}" {
+   m_iRank CAPTAIN
+   m_iRequiredXP 2300
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{5CB0777E88380770}" {
+   m_iRank MAJOR
+   m_iRequiredXP 3150
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{66DE7498E791FB45}" {
+   m_iRank COLONEL
+   m_iRequiredXP 4150
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{66DE7498E791FB72}" {
+   m_iRank GENERAL
+   m_iRequiredXP 5390
+   m_iRequestCD 30
+  }
+  SCR_RankIDCampaign "{66DE7498E791FB71}" {
+   m_iRank CUSTOM1
+   m_iRequiredXP 50000
+   m_iRequestCD 30
+  }
+ }
+}
